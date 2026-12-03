@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-const MONGO_URI = 'mongodb+srv://soyabin458_db_user:Forget123@cluster0.fpxnqfo.mongodb.net/week4';
+const MONGO_URI = 'mongodb+srv://mausamg200_db_user:admin@cluster0.jy5ivco.mongodb.net/';
 
 // Extended Schema (Task 1 + Portfolio Activity)
 const PersonSchema = new mongoose.Schema({
